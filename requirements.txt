@@ -1,0 +1,13 @@
+easyocr
+undetected-chromedriver
+selenium
+Pillow
+flask
+google-adk
+openai
+liteLLM
+pytesseract 
+python-dotenv 
+pillow
+
+# gptzero-py @ git+https://github.com/burningion/gptzero-py.git
